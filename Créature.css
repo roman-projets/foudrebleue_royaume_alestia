@@ -1,0 +1,136 @@
+body {
+    margin: 30px;
+    min-height: 100vh;
+    background-color: #08090c;
+    background-image: url("Fond Créature.png");
+    background-position: center top;
+    background-size: 100% auto;
+    color: azure;
+}
+
+a {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+a img {
+    display: block;
+    width: 200px;
+    transition: 0.5s ease;
+}
+
+a img:hover {
+    transform: scale(1.2);
+}
+
+#titre {
+    text-align: center;
+    text-decoration-line: underline;
+    text-decoration-color: red;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 2%;
+    border: 2px solid #8b6a3e;
+    border-radius: 8px;
+    box-shadow:
+        0 0 10px rgba(139, 106, 62, 0.4),
+        inset 0 0 15px rgba(0, 0, 0, 0.5);
+    margin-top: 5%;
+}
+
+h1 {
+    text-decoration-line: underline;
+    text-decoration-color: #8b6a3e;
+}
+
+.box_creature {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    /* margin-bottom: 5%; */
+}
+
+.description {
+    margin-left: 5%;
+}
+
+#description {
+    margin-left: -26%;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        min-height: 100vh;
+        background-position: center top;
+        background-size: auto 100%;
+        background-attachment: scroll;
+    }
+
+    a {
+        margin-right: 5px;
+    }
+
+    a img {
+        width: 100%;
+
+    }
+
+    #titre {
+        font-size: 1.8em;
+        margin-top: 25px;
+    }
+
+    h1 {
+        font-size: 1.6em;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    .box_creature {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .box_creature img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .box {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .description,
+    #description {
+        margin-left: 0;
+        margin-right: 0;
+        width: 90%;
+        text-align: center;
+    }
+
+
+
+    p {
+        font-size: 1em;
+        line-height: 1.6;
+    }
+}

@@ -1,0 +1,59 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 2%;
+    background-image:
+        linear-gradient(rgba(5, 12, 35, 0.35),
+            rgba(5, 12, 35, 0.35)),
+        url("fond d'écran universel.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: azure;
+}
+
+img,
+video {
+    width: 100%;
+}
+
+.accueil {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-left: 20px;
+}
+
+.accueil:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.accueil:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        font-family: 'Courier New', Courier, monospace;
+        margin: 3%;
+        background-image:
+            linear-gradient(rgba(5, 12, 35, 0.35),
+                rgba(5, 12, 35, 0.35)),
+            url("fond\ d\'écran\ universel_tel.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        color: azure;
+    }
+}

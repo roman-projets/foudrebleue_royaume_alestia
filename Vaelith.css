@@ -1,0 +1,249 @@
+body {
+    background-image: url("Fond\ d\'écran\ parchemin.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#divin {
+    margin-top: 20%;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: rgb(71, 11, 11);
+    color: rgb(71, 11, 11);
+}
+
+h1,
+h2,
+h3,
+p {
+    color: rgb(71, 11, 11);
+}
+
+/* --- Style du Bouton Accueil (Votre Style 4 Amélioré) --- */
+.header {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-bottom: 5%;
+}
+
+#accueil {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 25px;
+    font-size: 15px;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    color: azure;
+    background: #f4e7c5;
+    border: 2px solid #8b6a3e;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Conserve vos effets "brûlés" ::before et ::after */
+#accueil::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 10% 10%, rgba(0, 0, 0, 0.25), transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(0, 0, 0, 0.3), transparent 50%),
+        radial-gradient(circle at 50% 100%, rgba(0, 0, 0, 0.2), transparent 60%);
+    pointer-events: none;
+}
+
+#accueil::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    background: radial-gradient(circle at 20% 20%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 80% 30%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 30% 80%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 90% 80%, #2b1a0f 10%, transparent 40%);
+    z-index: -1;
+    filter: blur(2px);
+}
+
+/* Effet hover : chauffe / braise (conserve votre style) */
+#accueil:hover {
+    color: #1a120a;
+    background: #f8edd2;
+    box-shadow: 0 0 12px rgba(255, 140, 0, 0.4),
+        0 0 25px rgba(255, 90, 0, 0.2);
+    transform: scale(1.05);
+}
+
+#demi_dieu {
+    color: azure;
+    position: absolute;
+    top: 20px;
+    right: 150px;
+    padding: 10px 25px;
+    font-size: 15px;
+    font-weight: 700;
+    border: 2px solid #8b6a3e;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Conserve vos effets "brûlés" ::before et ::after */
+#demi_dieu::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 10% 10%, rgba(0, 0, 0, 0.25), transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(0, 0, 0, 0.3), transparent 50%),
+        radial-gradient(circle at 50% 100%, rgba(0, 0, 0, 0.2), transparent 60%);
+    pointer-events: none;
+}
+
+#demi_dieu::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    background: radial-gradient(circle at 20% 20%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 80% 30%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 30% 80%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 90% 80%, #2b1a0f 10%, transparent 40%);
+    z-index: -1;
+    filter: blur(2px);
+}
+
+/* Effet hover : chauffe / braise (conserve votre style) */
+#demi_dieu:hover {
+    color: #1a120a;
+    background: #f8edd2;
+    box-shadow: 0 0 12px rgba(255, 140, 0, 0.4),
+        0 0 25px rgba(255, 90, 0, 0.2);
+    transform: scale(1.05);
+}
+
+#divin_video {
+    margin-left: 25%;
+    width: 50%;
+}
+
+#actualiser {
+    color: azure;
+    position: absolute;
+    top: 20px;
+    right: 310px;
+    padding: 10px 25px;
+    font-size: 15px;
+    font-weight: 700;
+    border: 2px solid #8b6a3e;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Conserve vos effets "brûlés" ::before et ::after */
+#actualiser::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 10% 10%, rgba(0, 0, 0, 0.25), transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(0, 0, 0, 0.3), transparent 50%),
+        radial-gradient(circle at 50% 100%, rgba(0, 0, 0, 0.2), transparent 60%);
+    pointer-events: none;
+}
+
+#actualiser::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    background: radial-gradient(circle at 20% 20%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 80% 30%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 30% 80%, #2b1a0f 10%, transparent 40%),
+        radial-gradient(circle at 90% 80%, #2b1a0f 10%, transparent 40%);
+    z-index: -1;
+    filter: blur(2px);
+}
+
+/* Effet hover : chauffe / braise (conserve votre style) */
+#actualiser:hover {
+    color: #1a120a;
+    background: #f8edd2;
+    box-shadow: 0 0 12px rgba(255, 140, 0, 0.4),
+        0 0 25px rgba(255, 90, 0, 0.2);
+    transform: scale(1.05);
+}
+
+#divin_video {
+    margin-left: 25%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#tableau {
+    display: block;
+    margin-top: 2%;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    #accueil {
+        position: absolute;
+        top: 20px;
+        right: 5px;
+        text-align: center;
+    }
+
+    #demi_dieu {
+        position: absolute;
+        top: 65px;
+        right: 5px;
+        text-align: center;
+    }
+
+    #actualiser {
+        position: absolute;
+        top: 110px;
+        right: 5px;
+        text-align: center;
+    }
+
+    #divin {
+        margin-top: 55%;
+    }
+
+    #divin_video {
+        margin-left: 0;
+        width: 100%;
+    }
+
+}

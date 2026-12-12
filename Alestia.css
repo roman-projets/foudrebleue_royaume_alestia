@@ -1,0 +1,330 @@
+:root {
+    --gold: #c5a059;
+    --deep-blue: #1a3a5f;
+    --parchment: #f4ecd8;
+    --text-dark: #2c241a;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Garamond', serif;
+    background-color: #121212;
+    color: var(--text-dark);
+    /* Texture de fond discrète pour le corps de la page */
+    background-image: url('https://www.transparenttextures.com/patterns/dark-linen.png');
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+header {
+    background: var(--deep-blue);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    border-bottom: 5px solid var(--gold);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.motto {
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--gold);
+}
+
+nav {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.5s ease;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.2);
+}
+
+.container {
+    margin: 2rem auto;
+    background: var(--parchment);
+    padding: 5rem;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+    border-radius: 8px;
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* --- NOUVEAU STYLE POUR LE CADRE DE LA CARTE --- */
+.map-frame {
+    /* On utilise max-width pour que la carte puisse rétrécir sur mobile */
+    max-width: 100%;
+    /* Ajustement automatique de la hauteur pour garder les proportions */
+    height: auto;
+    margin: 0 auto 2.5rem auto;
+    /* Centré, avec de l'espace en bas */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Style du cadre doré et orné */
+    border: 8px solid;
+    border-image: linear-gradient(to bottom, #f0e0b0, #c5a059, #f0e0b0) 1;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.6);
+
+    font-style: italic;
+    color: #555;
+    background: #eee;
+    padding: 10px;
+    /* Petit padding intérieur */
+    box-sizing: border-box;
+    /* Pour que le padding ne fausse pas la taille */
+}
+
+/* Si vous insérez l'image réelle dans le cadre */
+.map-frame img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.Message {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 2.5rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 8px solid;
+    border-image: linear-gradient(to bottom, #f0e0b0, #c5a059, #f0e0b0) 1;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.6);
+    font-style: italic;
+    color: #555;
+    background: #eee;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.regions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 2.5rem;
+}
+
+.region-card {
+    border: 2px solid rgba(197, 160, 89, 0.4);
+    padding: 1.5rem;
+    border-radius: 5px;
+    transition: 0.3s ease;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.region-card:hover {
+    background: rgba(197, 160, 89, 0.15);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.region-card h3 {
+    color: var(--deep-blue);
+    margin-top: 0;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+.region-card a {
+    color: rgb(0, 176, 80);
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.8);
+    color: var(--gold);
+    font-size: 0.9rem;
+    margin-top: 3rem;
+    border-top: 3px solid var(--gold);
+}
+
+#symbole {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    z-index: 1000;
+    width: 120px;
+}
+
+#logout-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #002366, #4169E1);
+    color: white;
+    border: 1px solid #ffd700;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    z-index: 1000;
+}
+
+#logout-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+}
+
+/* On réutilise le style de l'overlay pour la transition de sortie */
+#transition-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, #002366, gold, green);
+    z-index: 9999;
+    opacity: 0;
+    transform: scale(0) rotate(-360deg);
+    pointer-events: none;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease;
+}
+
+#transition-overlay.active {
+    opacity: 1;
+    transform: scale(1.5) rotate(0deg);
+    pointer-events: auto;
+}
+
+.Logo {
+    cursor: not-allowed;
+}
+
+/* =======================================
+   Responsive téléphone
+======================================= */
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        width: 100%;
+        padding: 25px 10px;
+        text-align: center;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+        letter-spacing: 1px;
+        width: 100%;
+    }
+
+    .motto {
+        width: 100%;
+        font-size: 1rem;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+
+
+    #symbole {
+        position: static;
+        display: block;
+        width: 120px;
+        max-width: 80%;
+        margin: 20px auto;
+    }
+
+
+    #logout-btn {
+        position: static;
+        width: 80%;
+        max-width: 250px;
+        margin: 20px auto;
+        display: block;
+    }
+
+    nav {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 1rem;
+        column-gap: 10px;
+        row-gap: 12px;
+    }
+
+    nav a {
+        width: calc(50% - 5px);
+        text-align: center;
+    }
+
+    /* CONTENU */
+    .container {
+        width: 95%;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .map-frame {
+        width: 100%;
+        padding: 5px;
+        border-width: 5px;
+    }
+
+
+    .regions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+
+    .region-card {
+        width: 100%;
+        padding: 15px;
+    }
+
+
+    footer {
+        width: 100%;
+        padding: 15px;
+        font-size: 0.8rem;
+        text-align: center;
+    }
+}

@@ -1,0 +1,356 @@
+body {
+    background: url("QG\ secret\ de\ l\'aile\ de\ la\ nuit.png") center fixed;
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+#header {
+    background-color: #1F2A5A;
+    width: 100%;
+    margin-bottom: 2%;
+    color: red;
+    white-space: nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+}
+
+#Alestia {
+    transition: 0.3s ease;
+}
+
+#Alestia:hover {
+    transform: scale(1.1);
+}
+
+#header span {
+    cursor: all-scroll;
+    transition: 0.3s;
+}
+
+#header span:hover {
+    color: gold;
+}
+
+#Alestia {
+    width: 13%;
+    cursor: all-scroll;
+}
+
+#reload {
+    width: 10%;
+    cursor: wait;
+    height: auto;
+}
+
+#contenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#media_vault {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+
+#media_vault h1 {
+    color: azure;
+    text-decoration-line: underline;
+    text-decoration-color: azure;
+    cursor: all-scroll;
+}
+
+#media_vault h1:hover {
+    color: #1F2A5A;
+    text-decoration-line: underline;
+    text-decoration-color: #1F2A5A;
+}
+
+#media_vault img,
+#media_vault video {
+    width: 30%;
+    max-width: 800px;
+    height: auto;
+}
+
+#photo_vault {
+    cursor: all-scroll;
+}
+
+#explications {
+    width: 90%;
+    margin-top: 30px;
+    color: azure;
+    margin-bottom: 3%;
+}
+
+#fiche_lore {
+    color: azure;
+}
+
+.deux_images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.deux_images img {
+    width: 45%;
+    height: auto;
+}
+
+footer {
+    font-family: Georgia, 'Times New Roman', serif;
+    letter-spacing: 1px;
+    color: #cbb98f;
+    text-align: center;
+    padding: 15px;
+    background-color: #111827;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.lien-lore {
+    color: #00BFFF;
+    text-decoration: none;
+    cursor: all-scroll;
+}
+
+.lien-lore:hover {
+    color: #7FDBFF;
+    text-decoration: none;
+}
+
+.images-saint-verneuil {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.images-saint-verneuil img {
+    border-radius: 15px;
+}
+
+/* ============================= */
+/* ===== RESPONSIVE MOBILE ===== */
+/* ============================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        background-image: url("QG secret de l'aile de la nuit tel.png");
+        margin: 0;
+        padding: 0;
+        padding-bottom: 70px;
+        background-position: center bottom;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    /* ================= */
+    /* ===== HEADER ==== */
+    /* ================= */
+
+    #header {
+        width: 100%;
+        min-height: 70px;
+        margin: 0;
+        padding: 10px 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+
+        gap: 8px 12px;
+    }
+
+    #reload {
+        width: 75px;
+        height: auto;
+    }
+
+    #Alestia {
+        width: 100px;
+        height: auto;
+    }
+
+    #header span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 7px 10px;
+
+        font-size: 13px;
+        line-height: 1.2;
+        text-align: center;
+
+        cursor: pointer;
+        white-space: nowrap;
+    }
+
+
+    /* ================= */
+    /* ===== CONTENU === */
+    /* ================= */
+
+    #contenu {
+        width: 100%;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 0 12px;
+    }
+
+
+    /* ================= */
+    /* ===== IMAGES ==== */
+    /* ================= */
+
+    #media_vault {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 20px;
+    }
+
+    #media_vault img,
+    #media_vault video {
+        width: 92%;
+        max-width: 100%;
+        height: auto;
+
+        display: block;
+    }
+
+
+    /* ============================== */
+    /* ===== PLUSIEURS IMAGES ======= */
+    /* ============================== */
+
+    .deux_images {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 20px;
+    }
+
+    .deux_images img,
+    .deux_images video {
+        width: 92%;
+        max-width: 100%;
+        height: auto;
+
+        display: block;
+    }
+
+
+    /* ================= */
+    /* ===== TEXTE ===== */
+    /* ================= */
+
+    #explications {
+        width: 92%;
+        margin-top: 25px;
+        margin-bottom: 25px;
+
+        box-sizing: border-box;
+
+        color: azure;
+
+        font-size: 16px;
+        line-height: 1.6;
+
+        text-align: left;
+
+        overflow-wrap: break-word;
+    }
+
+    #explications h1 {
+        font-size: 24px !important;
+        line-height: 1.3;
+    }
+
+    #explications h2 {
+        font-size: 22px !important;
+        line-height: 1.3;
+    }
+
+    #explications h3 {
+        font-size: 20px !important;
+        line-height: 1.3;
+    }
+
+    #explications h4 {
+        font-size: 18px !important;
+        line-height: 1.3;
+    }
+
+    #explications p {
+        margin: 0;
+    }
+
+
+    /* ================= */
+    /* ===== FICHE ===== */
+    /* ================= */
+
+    #fiche_lore {
+        width: 92%;
+        box-sizing: border-box;
+        text-align: center;
+        padding-left: 25px;
+
+        color: azure;
+
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    /* ================= */
+    /* ===== FOOTER ==== */
+    /* ================= */
+
+    footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        box-sizing: border-box;
+
+        padding: 12px 10px;
+
+        font-size: 12px;
+        line-height: 1.5;
+
+        text-align: center;
+    }
+
+    .images-saint-verneuil {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}

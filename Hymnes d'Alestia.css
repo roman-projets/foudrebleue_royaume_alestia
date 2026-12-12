@@ -1,0 +1,65 @@
+body {
+    background: url(Monts\ Astryel.png) center fixed;
+    display: flex;
+    flex-direction: column;
+}
+
+#retour {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 2%;
+    width: 10%;
+}
+
+#retour:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+#retour:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+p,
+ol,
+li {
+    color: azure;
+}
+
+/* ========================= */
+/* Smartphones */
+/* ========================= */
+@media screen and (max-width: 768px) {
+
+    body {
+        background: url(Monts\ Astryel.png) no-repeat center fixed;
+        padding: 0 10px;
+    }
+
+    #retour {
+        display: block;
+        text-align: center;
+        width: 80%;
+        margin: 20px auto;
+    }
+
+    p,
+    ol,
+    li {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+}

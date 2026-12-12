@@ -1,0 +1,485 @@
+/* Couleurs de base */
+:root {
+    --gold: #d4af37;
+    --dark: #1a1a1a;
+    --light: #f9f7f2;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--light);
+    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navigation */
+header {
+    background-color: var(--dark);
+    padding: 20px 0;
+    border-bottom: 2px solid var(--gold);
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--gold);
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    /* Image de fond optionnelle */
+    background-size: cover;
+    color: white;
+    border-bottom: 5px double var(--gold);
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 3.5rem;
+}
+
+/* Galerie */
+.gallery {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.gallery h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: var(--gold);
+    margin: 10px auto;
+}
+
+#SA::after {
+    content: '';
+    display: block;
+    width: 350px;
+    height: 2px;
+    background: var(--gold);
+}
+
+#SA_video {
+    margin-bottom: 20px;
+}
+
+#CA::after {
+    content: '';
+    display: block;
+    width: 360px;
+    height: 2px;
+    background: var(--gold);
+}
+
+#LV:after {
+    content: '';
+    display: block;
+    width: 185px;
+    height: 2px;
+    background: var(--gold);
+}
+
+#MA::after {
+    content: '';
+    display: block;
+    width: 325px;
+    height: 2px;
+    background: var(--gold);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    border: 1px solid var(--gold);
+    padding: 10px;
+    background: white;
+    transition: transform 0.4s ease;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    /* L'image prend toute la largeur de sa carte */
+    height: auto;
+    /* La hauteur s'ajuste pour montrer toute l'image */
+    display: block;
+    /* Enlève l'espace sous l'image */
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-info {
+    padding: 20px;
+    background: #fff;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    /* Ligne de séparation */
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-name {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    /* Police royale */
+    color: var(--dark);
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* L'arrière-plan sombre qui couvre toute la page */
+.overlay {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.85);
+    /* Fond très sombre */
+    transition: opacity 500ms;
+    visibility: hidden;
+    /* Caché par défaut */
+    opacity: 0;
+    z-index: 1000;
+    /* Toujours au-dessus */
+}
+
+/* Quand l'ancre correspond à l'ID (clic sur le lien), on l'affiche */
+.overlay:target {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* La fenêtre pop-up elle-même */
+.popup {
+    margin: 70px auto;
+    padding: 20px;
+    background: #fff;
+    border: 3px double var(--gold);
+    /* Bordure double royale */
+    width: 70%;
+    max-width: 600px;
+    position: relative;
+    transition: all 5s ease-in-out;
+    box-shadow: 0 0 30px rgba(214, 175, 55, 0.5);
+}
+
+.popup-content {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Image dans la pop-up */
+.popup-content img {
+    max-width: 100%;
+    height: auto;
+    max-height: 400px;
+    margin-bottom: 20px;
+    border: 1px solid #eee;
+}
+
+/* Titre de la pop-up */
+.popup-content h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold-dim);
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+/* Description de la pop-up */
+.popup-content p {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Le bouton 'Fermer' (la croix) */
+.popup .close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    transition: all 200ms;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--dark);
+}
+
+.popup .close:hover {
+    color: var(--gold);
+}
+
+#desciptRoyal {
+    border-color: gold;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Cible l'arrière-plan de la modale spécifique */
+#desciptRoyal::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+    /* Noir avec 70% d'opacité */
+    backdrop-filter: blur(5px);
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Style 2 */
+#accueil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-left: 20px;
+}
+
+#accueil:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+#accueil:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.separator {
+    text-align: center;
+    overflow: hidden;
+}
+
+.separator::after {
+    content: "◈ ◈ ◈ ◈ ◈ ◈ ◈ ◈ ◈ ◈";
+    color: var(--gold);
+    font-size: 24px;
+    letter-spacing: 8px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+    background: #111827;
+    color: #f5e6c8;
+    margin: 10% auto;
+    padding: 20px;
+    width: 60%;
+    border: 1px solid gold;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+    color: gold;
+}
+
+
+/* Responsivité pour les mobiles */
+@media screen and (max-width: 700px) {
+    .popup {
+        width: 85%;
+        margin: 10% auto;
+    }
+}
+
+/* Footer */
+footer {
+    background: var(--dark);
+    color: var(--gold);
+    text-align: center;
+    padding: 40px 0;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+/* ========================= */
+/* MOBILES */
+/* ========================= */
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+    }
+
+    nav ul li {
+        margin: 8px 0;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    #accueil {
+        margin: 15px 0 0;
+        width: 90%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .gallery {
+        padding: 40px 20px;
+    }
+
+    .gallery h2 {
+        font-size: 2rem;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 8px;
+    }
+
+    .card-info {
+        padding: 15px;
+    }
+
+    .image-name {
+        font-size: 1rem;
+    }
+
+    .popup,
+    .modal-content {
+        width: 92%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .popup-content img {
+        max-height: 250px;
+    }
+
+    .popup-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .popup-content p {
+        font-size: 1rem;
+    }
+
+    .separator::after {
+        font-size: 16px;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+
+    footer {
+        padding: 25px 15px;
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+    }
+
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Famille royale (2).css">
+    <link rel="shortcut icon" href="Favicon Famille royale.png" type="image/x-icon">
+    <title>Famille royale</title>
+</head>
+
+<body onload="alertes()">
+
+    <header>
+        <nav>
+            <div class="logo">⚜️ Lumière
+                ⚜️ Honneur
+                ⚜️ Destin</div>
+            <ul>
+                <li>
+                    <button onclick="accueil('accueil')" id="accueil"><a href="Alestia.html"></a>Accueil</button>
+                </li>
+                <li><a href="Les Jugements des Cimes d’Astreyl.pdf" target="_blank">Les Jugements des Cimes
+                        d'Astreyl</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1><strong>Gloire au roi Alaric IV d’Alestia</strong></h1>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>La Famille Royale Actuelle</h2>
+        <div class="grid">
+            <div class="card"><img id="roi" src="Alaric IV Valenor d’Alestia.png" alt="" onclick=" ouvrir(this.id)">
+                <p class="image-name">Roi Alaric IV VALENOR</p>
+            </div>
+            <div class="card"><img id="reine" src="Elyndra Valenor Reine.png" alt="" onclick="ouvrir(this.id)">
+                <p class="image-name"> Reine Elyndra VALENOR</p>
+            </div>
+            <div class="card"><img id="prince" src="Kaelan Valenor Prince portrait.png" alt=""
+                    onclick="ouvrir(this.id)">
+                <p class="image-name">Prince Héritier Kaelan VALENOR</p>
+                <p id="contre_indication"></p>
+            </div>
+            <div id="modal_conspi" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="fermerModal()">✖</span>
+                    <div id="modal_text"></div>
+                </div>
+            </div>
+
+            <div class="card"><img id="princesse" src="Aelyra Valenor Princesse Portrait.png" alt=""
+                    onclick="ouvrir(this.id)">
+                <p class="image-name">Princesse Aelyra VALENOR</p>
+            </div>
+            <div class="card"><img id="fraternelle" src="Kaelan et Aelyra, Peinture.png" alt=""
+                    onclick="ouvrir(this.id)">
+                <p class="image-name">Liens forts</p>
+            </div>
+        </div>
+    </section>
+
+    <dialog id="desciptRoyal">
+        <p>Ceci est une fenêtre modale native.</p>
+        <button onclick="fermer()">Fermer</button>
+    </dialog>
+    <div class="separator"></div>
+    </div>
+    <div>
+        <h2 id="SA">Signification du drapeau d'Alestia</h2><video id="SA_video" controls poster="Drapeau d'Alestia.png"
+            style="width:100%; max-width:700px;">
+            <source src="Signification du drapeau d'Alestia.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="separator"></div>
+    <h2 id="CA">Calendrier du Cycle 4996 d'Alestia</h2>
+    <div><img src="Calendrier d'Alestia.png" alt="" width="100%"></div>
+    <div class="separator"></div>
+    <h2 id="LV">Ligné VALENOR</h2>
+    <p>Il s'agit des membres ayant eu le plus d'influence et d'impact au sein de la lignée VALENOR</p>
+    <div><img src="Ligné Valenor.png" alt="" width="100%"></div>
+    <div class="separator"></div>
+    <h2 id="MA">Monnaie du Royaume d'Alestia</h2>
+    <div><img src="Monnaie d'Alestia.jpeg" alt="" width="100%"></div>
+    <footer>
+        <p>&copy; 2026 Alestia - Tous droits réservés</p>
+    </footer>
+
+</body>
+
+<script src="Famille royale (2).js"></script>
+
+</html>

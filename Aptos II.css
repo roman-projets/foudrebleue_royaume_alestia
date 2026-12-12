@@ -1,0 +1,77 @@
+body {
+    /* background: url(AptosII.png) no-repeat center center fixed; */
+    background: url(Salle\ royale\ dAptos\ II.png) center fixed;
+    margin-top: 0%;
+    margin-left: 0%;
+    margin-right: 0%;
+    margin-bottom: 2%;
+
+}
+
+#header {
+    background-color: #E8D9A8;
+    padding: 10px;
+    display: flex;
+    opacity: 0.8;
+}
+
+#header a {
+    text-decoration: none;
+    color: white;
+}
+
+.accueil {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-left: 20px;
+}
+
+.accueil:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.accueil:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+#block {
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+p {
+    color: azure;
+    font-size: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    #header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #header button {
+        width: 90%;
+    }
+
+    body {
+        background: url("Salle royale dAptos II.png") no-repeat center center fixed;
+        background-size: cover;
+        margin: 0;
+        padding: 0 0 2% 0;
+        min-height: 100vh;
+    }
+}

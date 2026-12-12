@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    background-image:
+        linear-gradient(rgba(5, 12, 35, 0.35),
+            rgba(5, 12, 35, 0.35)),
+        url("fond d'écran universel.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: azure;
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #002366;
+    margin-bottom: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 0;
+}
+
+#portrait img {
+    width: 15%;
+    cursor: pointer;
+}
+
+#header a {
+    text-decoration: none;
+    color: #00A86B;
+    margin-left: 30px;
+    transition: 0.3s;
+    padding: 0 15px;
+}
+
+#header a:hover {
+    color: gold;
+}
+
+#header a:first-of-type {
+    margin-left: auto;
+}
+
+#contenu {
+    margin-left: 7%;
+    margin-right: 7%;
+}
+
+h1 {
+    text-align: center;
+    color: #00A86B;
+    text-decoration-color: #00A86B;
+    text-decoration-style: double;
+    text-decoration-line: underline;
+}
+
+.bordure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-color: white;
+    border-width: 10px;
+    border-radius: 32px;
+    border-style: ridge;
+    padding: 2%;
+    margin-bottom: 5%;
+}
+
+.bordure h2 {
+    text-align: center;
+    text-decoration-line: underline;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 0;
+        background-image:
+            linear-gradient(rgba(5, 12, 35, 0.35),
+                rgba(5, 12, 35, 0.35)),
+            url("fond\ d\'écran\ universel_tel.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        color: azure;
+    }
+
+    #header {
+        padding: 8px 10px;
+    }
+
+    #portrait img {
+        width: 60px;
+    }
+
+    #header a {
+        margin-left: 10px;
+        padding: 0 5px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    .bordure {
+        width: 90%;
+    }
+
+    .bordure h2 {
+        text-align: center;
+    }
+
+}

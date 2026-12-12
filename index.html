@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="Favicon Famille royale.png" type="image/x-icon">
+    <link rel="stylesheet" href="Royaume d'Alestia - Connexion.css">
+    <title>Royaume d'Alestia - Connexion</title>
+</head>
+
+<body>
+    <div id="transition-overlay"></div>
+    <div class="login-container">
+        <form id="login-form" method="POST" action="login.php">
+            <h2>Connexion</h2>
+
+            <input type="text" id="username" placeholder="Nom d'utilisateur" required>
+
+            <div class="password-wrapper">
+                <input type="password" id="password" placeholder="Mot de passe" required>
+                <button type="button" id="togglePassword">👁️</button>
+            </div>
+
+            <button type="submit">Se connecter</button>
+            <p id="message"></p>
+        </form>
+    </div>
+
+    <script src="Royaume d'Alestia - Connexion.js"></script>
+</body>
+
+</html>
