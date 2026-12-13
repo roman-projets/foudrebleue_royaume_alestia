@@ -12,6 +12,11 @@ body {
     color: azure;
 }
 
+span {
+    color: azure;
+    text-decoration: none;
+}
+
 img,
 video {
     width: 100%;
