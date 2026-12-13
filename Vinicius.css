@@ -67,11 +67,7 @@ body {
 }
 
 #contenu img {
-    width: 30%;
-}
-
-#contenu img.grande-image {
-    width: 55%;
+    width: 175%;
 }
 
 h1,
