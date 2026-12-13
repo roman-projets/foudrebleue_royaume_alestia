@@ -89,7 +89,7 @@ function secret(arg) {
     else if (arg === "mission_galactic") {
         media.innerHTML = ` <div class="deux_images">
         <video id="photo_vault" controls autoplay>
-            <source src="Mission_galactic.mp4" type="video/mp4">
+            <source src="Mission_Galactic.mp4" type="video/mp4">
                 .
         </video>
         <img class="image_secondaire" src="Mission ''Galactic''.png" alt="">`
