@@ -7,7 +7,7 @@ logoutBtn.addEventListener('click', function () {
 
     // 2. Redirige vers la page de connexion après l'animation
     setTimeout(() => {
-        window.location.href = "Index.html";
+        window.location.href = "index.html";
     }, 800);
 });
 
