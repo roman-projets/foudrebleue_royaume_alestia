@@ -242,7 +242,12 @@ p {
     }
 
     #divin {
-        margin-top: 55%;
+        margin-top: 60%;
+    }
+
+    #divin img {
+        margin-left: 0%;
+        width: 100%;
     }
 
     #divin_video {
