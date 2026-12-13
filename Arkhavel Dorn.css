@@ -358,7 +358,7 @@ header a:hover {
 
 @media screen and (max-width: 768px) {
     .accueil {
-        margin-bottom: 120%;
+        margin-bottom: 150%;
     }
 
     #details {

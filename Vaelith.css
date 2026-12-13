@@ -9,7 +9,11 @@ body {
 }
 
 #divin {
-    margin-top: 20%;
+    margin-top: 10%;
+}
+
+#divin img {
+    margin-left: 25%;
 }
 
 h1 {

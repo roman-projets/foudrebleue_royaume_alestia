@@ -12,7 +12,7 @@ function actualiser(click) {
 function onglets(click) {
     const divin = document.querySelector("#divin")
     if (click === "Sylkio Diopantas")
-        divin.innerHTML = `        <video id="divin_video" controls poster="Vaelith & Sylkio Diopantas.png">
+        divin.innerHTML = `<img src="Sylkio Diopantas.png" width="50%"><video id="divin_video" controls poster="Vaelith & Sylkio Diopantas.png">
     <source src="Sylkio Diopantas.mp4" type="video/mp4">
         </video>
         <br><br>
