@@ -294,6 +294,7 @@ footer {
         gap: 12px 8px;
         padding: 1.2rem 10px;
         overflow: hidden;
+        flex-wrap: wrap;
     }
 
     nav a {
