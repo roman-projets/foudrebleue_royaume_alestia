@@ -53,8 +53,8 @@ nav {
     padding: 1.5rem 2rem;
     display: flex;
     align-items: center;
-    justify-content: space-around;
-    gap: 35px;
+    justify-content: center;
+    gap: 25px;
     flex-wrap: nowrap;
     width: 100%;
 }
@@ -294,7 +294,6 @@ footer {
         gap: 12px 8px;
         padding: 1.2rem 10px;
         overflow: hidden;
-        flex-wrap: wrap;
     }
 
     nav a {
