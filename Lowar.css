@@ -50,6 +50,10 @@ video {
         background-attachment: scroll;
     }
 
+    #reload:hover {
+        transform: scale(0.75);
+    }
+
     #contenu {
         flex-direction: column;
         gap: 25px;

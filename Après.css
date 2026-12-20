@@ -61,4 +61,9 @@ video {
         background-repeat: no-repeat;
         color: azure;
     }
+
+    img,
+    video {
+        width: 100%;
+    }
 }

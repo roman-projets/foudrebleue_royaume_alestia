@@ -216,33 +216,24 @@ p {
         display: flex;
         justify-content: center;
         align-items: center;
+        flex-direction: row;
         width: 100%;
-        z-index: 1000;
     }
 
     #accueil {
-        position: absolute;
-        top: 20px;
-        right: 5px;
         text-align: center;
     }
 
     #demi_dieu {
-        position: absolute;
-        top: 65px;
-        right: 5px;
         text-align: center;
     }
 
     #actualiser {
-        position: absolute;
-        top: 110px;
-        right: 5px;
         text-align: center;
     }
 
     #divin {
-        margin-top: 60%;
+        margin-top: 15%;
     }
 
     #divin img {
