@@ -106,23 +106,18 @@ header {
     background-color: rgb(44, 44, 44);
 }
 
-/* h
-    color: white; */
-/* Couleur initiale */
-/* text-decoration: none;
-    margin: 0 20px;
-    font-weight: bold;
-    text-transform: uppercase;
-    font-size: 0.9rem;
-    letter-spacing: 1px;
-    transition: 0.3s;
-} */
+.accueil {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 30%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
 
 /* Style 3 */
 #accueil {
-    position: absolute;
-    right: 0;
-    top: 0;
     margin: 10px;
     display: inline-block;
     padding: 14px 50px 14px 28px;
@@ -159,9 +154,6 @@ header {
 /* Ornement à droite */
 #accueil::after {
     content: "❖";
-    position: absolute;
-    right: 18px;
-    top: 50%;
     transform: translateY(-50%);
     font-size: 14px;
     color: #c9a45c;
@@ -178,9 +170,6 @@ header {
 }
 
 #actualiser {
-    position: absolute;
-    right: 0;
-    top: 65px;
     margin: 10px;
     display: inline-block;
     padding: 14px 50px 14px 28px;
@@ -217,9 +206,6 @@ header {
 /* Ornement à droite */
 #actualiser::after {
     content: "❖";
-    position: absolute;
-    right: 18px;
-    top: 50%;
     transform: translateY(-50%);
     font-size: 14px;
     color: #c9a45c;
@@ -236,9 +222,6 @@ header {
 }
 
 #details {
-    position: absolute;
-    left: 0;
-    top: 140px;
     margin: 10px;
     display: inline-block;
     padding: 14px 50px 14px 28px;
@@ -275,9 +258,6 @@ header {
 /* Ornement à droite */
 #details::after {
     content: "❖";
-    position: absolute;
-    right: 18px;
-    top: 50%;
     transform: translateY(-50%);
     font-size: 14px;
     color: #c9a45c;
@@ -294,9 +274,6 @@ header {
 }
 
 #vaeldyn {
-    position: absolute;
-    right: 0;
-    top: 140px;
     margin: 10px;
     display: inline-block;
     padding: 14px 50px 14px 28px;
@@ -333,9 +310,6 @@ header {
 /* Ornement à droite */
 #vaeldyn::after {
     content: "❖";
-    position: absolute;
-    right: 18px;
-    top: 50%;
     transform: translateY(-50%);
     font-size: 14px;
     color: #c9a45c;
@@ -358,12 +332,7 @@ header a:hover {
 
 @media screen and (max-width: 768px) {
     .accueil {
-        margin-bottom: 150%;
-    }
-
-    #details {
-        position: absolute;
-        left: 10px;
-        top: 200px;
+        display: flex;
+        flex-direction: column;
     }
 }
