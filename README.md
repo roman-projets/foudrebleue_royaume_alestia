@@ -3,19 +3,19 @@
 ### Un royaume, une histoire, un univers à découvrir.
 
 ![Statut](https://img.shields.io/badge/Projet-Univers_fictif-00A86B?style=for-the-badge)
-![Technologies](https://img.shields.io/badge/Technologies-HTML%20%7C%20CSS%20%7C%20JavaScript-blue?style=for-the-badge)
-![Hébergement](https://img.shields.io/badge/Hébergement-Netlify-00C7B7?style=for-the-badge)
+![Technologies](https://img.shields.io/badge/HTML-CSS-JavaScript-blue?style=for-the-badge)
+![Hébergement](https://img.shields.io/badge/Hébergement-GitHub_Pages-181717?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-En_développement-orange?style=for-the-badge)
 
 ---
 
 ## 📖 Présentation du projet
 
-**Royaume d'Alestia** est un projet personnel de création d'un univers fictif médiéval-fantastique, développé sous la forme d'un site web.
+**Royaume d'Alestia** est un projet personnel de création d'un univers fictif médiéval-fantastique, développé sous la forme d'un site web interactif.
 
 Ce projet a pour ambition de donner vie à un royaume à travers une expérience numérique immersive, mêlant narration, personnages, histoire, institutions, illustrations et contenus audiovisuels.
 
-Le site constitue une porte d'entrée dans cet univers. Il permet de découvrir progressivement les différentes composantes du royaume et de naviguer entre ses différentes pages.
+Le site constitue une véritable porte d'entrée dans cet univers. Il permet de découvrir progressivement les différentes composantes du royaume et de naviguer entre ses différentes pages.
 
 L'objectif est de construire un univers cohérent, disposant de sa propre identité visuelle, de son organisation politique, de ses personnages et de son histoire.
 
@@ -32,7 +32,7 @@ Son univers repose notamment sur plusieurs éléments :
 - **Les territoires :** les différentes régions qui composent le royaume.
 - **L'histoire :** une chronologie et des événements propres à l'univers.
 
-Chaque élément participe à la cohérence générale de cet univers fictif.
+Chaque élément est conçu pour participer à la cohérence générale de cet univers fictif.
 
 ## 👑 Identité du royaume
 
@@ -53,15 +53,21 @@ Le site présente plusieurs aspects de l'univers d'Alestia.
 
 ### 1. Le pouvoir royal
 
-Présentation de la monarchie, de la Couronne et de l'autorité royale. Le roi constitue la figure centrale du pouvoir politique du royaume.
+Présentation de la monarchie, de la Couronne et de l'autorité royale.
+
+Le roi constitue la figure centrale du pouvoir politique du royaume.
 
 ### 2. Les grandes maisons nobles
 
-Présentation des familles aristocratiques, de leurs lignées, de leurs membres et de leur influence. Les maisons nobles disposent de titres héréditaires et occupent une place importante dans l'équilibre politique du royaume.
+Présentation des familles aristocratiques, de leurs lignées, de leurs membres et de leur influence.
+
+Les maisons nobles disposent de titres héréditaires et occupent une place importante dans l'équilibre politique du royaume.
 
 ### 3. L'armée royale
 
-Présentation de l'institution militaire et de son organisation hiérarchique, avec notamment les grades suivants :
+Présentation de l'institution militaire et de son organisation hiérarchique.
+
+L'armée est structurée autour de plusieurs grades et responsabilités, avec notamment :
 
 - Généraux
 - Colonels
@@ -95,13 +101,13 @@ Le projet repose sur des technologies web classiques, sans dépendre d'un framew
 | Images | Illustrations et éléments visuels |
 | Vidéos | Contenus audiovisuels et immersion |
 | Git | Gestion des versions du projet |
-| GitHub | Hébergement du code source |
-| Netlify | Déploiement du site web |
+| GitHub | Hébergement du code source et gestion du dépôt |
+| GitHub Pages | Publication et hébergement du site web |
 | Dailymotion | Hébergement et diffusion de contenus vidéo |
 
 ## 🏗️ Architecture du projet
 
-Le projet est organisé autour de plusieurs types de ressources :
+Le projet est organisé autour de plusieurs ressources :
 
 - **Pages HTML :** contenu et structure des différentes sections.
 - **Feuilles CSS :** styles, mise en page, responsive design et animations.
@@ -136,30 +142,32 @@ Cette approche permet de conserver un dépôt consacré principalement au code s
 
 ## 🚀 Hébergement et déploiement
 
-Le projet est développé et versionné sur GitHub.
+Le projet est développé, versionné et publié à l'aide de GitHub.
 
-**Dépôt GitHub :**  
-https://github.com/foudrebleue/royaume-alestia
+**Dépôt GitHub :**
 
-**Site web :**  
-https://foudrebleue-royaume-alestia.netlify.app/alestia
+https://github.com/roman-projets/foudrebleue_royaume_alestia
 
-Le déploiement permet de rendre le site accessible publiquement sans nécessiter d'installation particulière pour les visiteurs.
+**Site web :**
+
+https://roman-projets.github.io/foudrebleue_royaume_alestia/
+
+Le site est publié avec **GitHub Pages**, ce qui permet de le rendre accessible publiquement directement depuis le dépôt GitHub.
 
 ## 🔧 Installation et utilisation
 
-Pour consulter le projet localement :
+Pour récupérer le projet localement :
 
 1. Cloner le dépôt GitHub.
 
 ```bash
-git clone https://github.com/foudrebleue/royaume-alestia.git
+git clone https://github.com/roman-projets/foudrebleue_royaume_alestia.git
 ```
 
 2. Accéder au dossier du projet.
 
 ```bash
-cd royaume-alestia
+cd foudrebleue_royaume_alestia
 ```
 
 3. Ouvrir le fichier HTML principal dans un navigateur.
@@ -172,7 +180,7 @@ Royaume d'Alestia est un projet évolutif.
 
 De nouvelles pages, illustrations, informations et fonctionnalités peuvent être ajoutées au fur et à mesure de son développement.
 
-Les évolutions peuvent notamment viser à :
+Les évolutions visent notamment à :
 
 - Enrichir les différentes sections du royaume.
 - Améliorer la navigation.
@@ -201,7 +209,7 @@ Projet personnel de création web et d'univers fictif.
 
 Développement, conception graphique, organisation du contenu et création de l'univers.
 
-GitHub : https://github.com/foudrebleue
+GitHub : https://github.com/roman-projets
 
 ---
 
