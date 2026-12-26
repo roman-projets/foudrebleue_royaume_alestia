@@ -20,6 +20,8 @@ span {
 img,
 video {
     width: 50%;
+    display: flex;
+    flex-direction: column;
 }
 
 .accueil {
