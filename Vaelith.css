@@ -211,39 +211,83 @@ p {
     height: auto;
 }
 
+
+/* ==========================================
+   CORRECTIONS RESPONSIVE - ALESTIA
+   Ne modifie pas le design original
+   ========================================== */
+
 @media screen and (max-width: 768px) {
+
+    /* Fond et marges */
+    body {
+        margin-left: 2%;
+        margin-right: 2%;
+        background-attachment: scroll;
+    }
+
+    /* Navigation */
     .header {
+        position: relative;
         display: flex;
         justify-content: center;
         align-items: center;
-        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
         width: 100%;
+        margin-top: 20px;
+        margin-bottom: 20px;
     }
 
-    #accueil {
-        text-align: center;
-    }
-
-    #demi_dieu {
-        text-align: center;
-    }
-
+    /* Annule uniquement le positionnement absolu */
+    #accueil,
+    #demi_dieu,
     #actualiser {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: 0;
+        flex: 1 1 auto;
+        min-width: 0;
         text-align: center;
+        white-space: nowrap;
     }
 
+    /* Images */
     #divin {
         margin-top: 15%;
     }
 
     #divin img {
-        margin-left: 0%;
+        display: block;
         width: 100%;
+        max-width: 550px;
+        height: auto;
+        margin: 0 auto;
     }
 
+    /* Vidéos */
     #divin_video {
-        margin-left: 0;
         width: 100%;
+        margin-left: 0;
+    }
+
+    /* Tableau */
+    #tableau {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Très petits écrans */
+@media screen and (max-width: 380px) {
+
+    #accueil,
+    #demi_dieu,
+    #actualiser {
+        padding: 8px 10px;
+        font-size: 11px;
     }
 
 }
